@@ -1,0 +1,16 @@
+# ENV files
+.env
+.env.*
+env.development
+
+# Node modules
+node_modules
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
